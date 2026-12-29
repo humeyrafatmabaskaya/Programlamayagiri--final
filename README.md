@@ -13,9 +13,9 @@ Mevcut web sayfasının tasarım dilini koruyarak kullanıcıların masalları d
 - Masal arama ve temaya göre filtreleme
 - Rastgele masal seçme
 - Favorilere masal ekleme
-- Yazı boyutunu değiştirme
-- Önceki ve sonraki masala geçiş
 - Masal sözlüğü
+- Tahmini okuma süresi
+- Masal öneri sistemi
 
 ## Google Colab ile Metin Analizi
 
